@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo/odvd-logo.svg" alt="ODVD" width="320"></p>
+
 # ODVD — Open DVD Format
 
 **Status: v0.1 draft — for review, not yet stable. No code in this repo yet.**
